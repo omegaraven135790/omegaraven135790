@@ -1,4 +1,4 @@
-## Hi there 👋, Im a student studying at Taylors university in Malaysia in Bachelor's in computer science in my first year(or not depending on when i actually update this), Im an aspiring developer and I prefer to code In C and python the most.
+## Hi there 👋, Im a comp science student and full stack developer freelancer based in Malaysia.
 
 <!--
 **omegaraven135790/omegaraven135790** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
